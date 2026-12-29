@@ -35,6 +35,10 @@ Once installed, Codravel checks this feed for new versions and offers to install
   sha256sum -c SHA256SUMS
   ```
 
+## Security
+
+Report a security problem privately to **office@sjd.co.il** ([SECURITY.md](SECURITY.md)).
+
 ---
 
 <p align="center">
